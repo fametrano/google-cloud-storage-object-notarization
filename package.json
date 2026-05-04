@@ -1,6 +1,6 @@
 {
     "dependencies": {
-        "uuid": "^3.0.1",
+        "uuid": "^14.0.0",
         "javascript-opentimestamps": "^0.2",
         "@google-cloud/storage": "^1.7.0"
     }
